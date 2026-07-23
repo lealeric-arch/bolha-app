@@ -1,0 +1,11 @@
+{
+  "appId": "br.com.entrecolunas.bolha",
+  "appName": "Bolha",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "AdMob": {}
+  }
+}
