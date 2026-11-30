@@ -2,10 +2,8 @@
   "appId": "br.com.entrecolunas.bolha",
   "appName": "Bolha",
   "webDir": "www",
+  "backgroundColor": "#0e1726",
   "android": {
     "allowMixedContent": false
-  },
-  "plugins": {
-    "AdMob": {}
   }
 }

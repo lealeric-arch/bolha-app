@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0e1726">
+<title>Bolha</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div class="stat"><span class="label">Hoje</span><span id="session">0</span></div>
+  <div class="stat main"><span class="label">Total</span><span id="total">0</span></div>
+  <div class="stat"><span class="label">Folhas</span><span id="sheets">0</span></div>
+  <button id="menuBtn" aria-label="Menu">☰</button>
+</header>
+
+<main id="board" aria-label="Folha de plástico bolha"></main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div id="menu" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
+  <div class="panel">
+    <h2 id="menuTitle">Bolha</h2>
+    <p class="sub">Plástico bolha infinito para relaxar</p>
+
+    <h3>Cor da folha</h3>
+    <div id="skins" class="skins"></div>
+
+    <h3>Tamanho das bolhas</h3>
+    <div class="seg" id="sizeSeg">
+      <button data-size="s">Pequenas</button>
+      <button data-size="m">Médias</button>
+      <button data-size="l">Grandes</button>
+    </div>
+
+    <div class="row"><span>Som</span><label class="switch"><input type="checkbox" id="optSound"><span></span></label></div>
+    <div class="row"><span>Vibração</span><label class="switch"><input type="checkbox" id="optHaptic"><span></span></label></div>
+
+    <button id="newSheet" class="btn">Nova folha</button>
+    <button id="closeMenu" class="btn ghost">Voltar</button>
+    <p class="foot">Recorde em uma folha: <b id="bestTime">—</b><br><a href="https://lealeric-arch.github.io/bolha-app/privacy-policy.html" target="_blank" rel="noopener">Política de privacidade</a></p>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
