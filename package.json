@@ -1,20 +1,19 @@
 {
   "name": "bolha",
   "version": "1.0.0",
+  "private": true,
   "description": "Bolha - plastico bolha infinito para relaxar",
   "scripts": {
     "android:add": "npx cap add android",
-    "android:sync": "npx cap sync android",
-    "android:open": "npx cap open android"
+    "android:sync": "npx cap sync android"
   },
   "dependencies": {
-    "@capacitor/android": "^6.1.0",
-    "@capacitor/core": "^6.1.0",
-    "@capacitor/haptics": "^6.0.0",
-    "@capacitor/preferences": "^6.0.0",
-    "@capacitor-community/admob": "^6.1.0"
+    "@capacitor/android": "8.6.2",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.6.2",
+    "@capacitor/haptics": "8.0.2"
   },
   "devDependencies": {
-    "@capacitor/cli": "^6.1.0"
+    "@capacitor/cli": "8.6.2"
   }
 }
